@@ -12,14 +12,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>オーダーメイド業務アプリ制作｜型紙工房（株式会社Himorogi）</title>
-<meta name="description" content="市販の業務ソフトに合わないなら、現場の型紙から仕立てます。オーダーメイド業務アプリ制作。">
+<meta name="description" content="伺います。聞かせてください。市販ソフトに仕事を合わせる不自由から、御社だけの業務アプリを型紙から仕立てます。">
 <link rel="canonical" href="https://katagami-koubou.himorogi.co.jp/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="型紙工房">
 <meta property="og:title" content="オーダーメイド業務アプリ制作｜型紙工房（株式会社Himorogi）">
-<meta property="og:description" content="市販の業務ソフトに合わないなら、現場の型紙から仕立てます。オーダーメイド業務アプリ制作。">
+<meta property="og:description" content="伺います。聞かせてください。市販ソフトに仕事を合わせる不自由から、御社だけの業務アプリを型紙から仕立てます。">
 <meta property="og:url" content="https://katagami-koubou.himorogi.co.jp/">
 <meta property="og:image" content="https://katagami-koubou.himorogi.co.jp/images/ogp.png">
 <meta property="og:locale" content="ja_JP">
@@ -173,7 +173,16 @@
   .hero .lede {
     margin-top: 22px; max-width: 46ch; color: var(--ink-soft); font-size: 1.02rem;
   }
+  .hero .lede b { color: var(--ink); font-weight: 700; }
   .hero .cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 32px; }
+  .hero-note { margin-top: 14px; font-size: .82rem; color: var(--ink-faint); }
+  .case-group-head { margin: 64px 0 24px; padding-top: 28px; border-top: 1px dashed var(--line-strong); }
+  .case-group-head.is-first { margin-top: 0; padding-top: 0; border-top: none; }
+  .case-group-head h3 { font-size: 1.2rem; }
+  .case-group-head p { margin-top: 8px; color: var(--ink-soft); font-size: .93rem; max-width: 62ch; }
+  .origin-card .req-label { margin-bottom: 4px; }
+  .origin-card .origin-start { font-family: var(--font-display); font-size: 1.02rem; color: var(--ink); line-height: 1.6; margin-bottom: 10px; }
+  .origin-card a { display: inline-block; margin-top: 12px; font-size: .86rem; color: var(--accent); }
   .hero-art { justify-self: center; width: min(100%, 380px); }
 
   /* ---------- section scaffolding ---------- */
@@ -392,10 +401,10 @@
   <div class="wrap">
     <div class="brand">型紙工房<small>KATAGAMI&nbsp;KOUBOU</small></div>
     <nav class="site-nav">
-      <a href="#problem">サービスについて</a>
-      <a href="#case">制作事例</a>
+      <a href="#maker">作り手</a>
+      <a href="#case">仕立てた事例</a>
       <a href="#process">流れ</a>
-      <a href="#contact" class="btn btn-solid nav-cta">ご相談はこちら</a>
+      <a href="#contact" class="btn btn-solid nav-cta">話を聞いてほしい</a>
     </nav>
   </div>
 </header>
@@ -405,15 +414,18 @@
     <div class="wrap">
       <div>
         <span class="eyebrow">オーダーメイド業務アプリ制作</span>
-        <h1>既製品じゃない、<br>現場の型紙で。</h1>
+        <h1>伺います。<br>聞かせてください。</h1>
         <p class="lede">
-          勤怠管理、在庫管理、予約管理——市販のソフトは「ここさえ直れば」がいつまでも直りません。
-          型紙工房は、実際に使う方の声を採寸し、その現場だけの一着に仕立てます。
+          <b>御社の“不自由”から、型紙を起こします。</b><br>
+          市販のソフトに、仕事のやり方を無理に合わせていませんか。
+          型紙工房は、まず現場に伺ってお話を聞くところから始めます。
+          「ここが面倒」「これができたらいいのに」——そんな一言を、御社だけの業務アプリに仕立てます。
         </p>
         <div class="cta-row">
-          <a class="btn btn-solid" href="#contact">まずは無料相談</a>
-          <a class="btn btn-line" href="#case">制作事例を見る</a>
+          <a class="btn btn-solid" href="#contact">話を聞いてほしい</a>
+          <a class="btn btn-line" href="#case">仕立てた事例を見る</a>
         </div>
+        <p class="hero-note">※ご相談は無料です。訪問・オンライン、どちらでも伺います。</p>
       </div>
       <svg class="hero-art" viewBox="0 0 420 380" fill="none" aria-hidden="true">
         <!-- 後ろ身頃(パターンピース) -->
@@ -468,6 +480,25 @@
     <div class="tape-ticks"></div>
     <div class="tape-numbers"><span>0</span><span>10</span><span>20</span><span>30</span><span>40</span><span>50</span><span>60</span><span>70</span><span>80</span><span>90</span><span>100</span></div>
   </div>
+
+  <section id="maker" style="background:var(--paper-card-2);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-label">Maker</span>
+        <h2>仕立てるのは、<br>話を聞くのが仕事だった人間です。</h2>
+      </div>
+      <div class="pricing-panel">
+        <div class="pricing-copy">
+          <p>株式会社Himorogiの代表は、もとは美容師でした。多くのスタッフを抱えるサロンを切り盛りし、お客さま一人ひとりの話を聞いて、その人に合う形に仕上げてきました。</p>
+          <p>今はその仕事を、業務アプリでやっています。完成品を納めて終わりではなく、使っていただきながら一緒に直していく。長く付き合える“デジタルの相談相手”でいたいと考えています。</p>
+        </div>
+        <div class="pricing-note">
+          <strong>こんな一言から、始めています</strong>
+          「毎月の集計が終わらない」「このソフト、ここだけ違う」「紙とカレンダーに同じことを書いている」。まとまっていなくて大丈夫です。
+        </div>
+      </div>
+    </div>
+  </section>
 
   <section id="problem">
     <div class="wrap">
@@ -530,89 +561,30 @@
     <div class="wrap">
       <div class="section-head">
         <span class="section-label">Case</span>
-        <h2>制作事例</h2>
-        <p>「市販のソフトでは、思うとおりにならない」——そんなご相談から仕立てた、実際に稼働しているアプリの一例です。<br>どんなご依頼から始まり、どんな形になったのかをご紹介します（クライアント様のお名前は伏せています）。</p>
-      </div>
-      <div class="case-panel">
-        <span class="case-tag">CASE 01 ・ 福祉施設</span>
-        <h3>とある福祉施設様の「勤怠・給与管理アプリ」</h3>
-        <div class="case-request">
-          <span class="req-label">ご依頼の内容</span>
-          <ul>
-            <li>複数の施設を運営していて、スタッフの多くが日によって別の施設に入る</li>
-            <li>同じ人でも、施設が変われば業務の内容も金額も変わる</li>
-            <li>月末のたびに、記録を施設ごと・業務ごとに手で数え直してから、ひとりずつ給与を計算している</li>
-          </ul>
-          <p class="req-want">この記録と月末の集計を、<b>もっと楽に、間違いなく</b>できるようにしたい。</p>
-        </div>
-        <p class="case-answer">そこで、こう仕立てました ↓</p>
-        <p class="case-lede">
-          カレンダーで日付を選び、施設と業務を選ぶだけで勤怠を記録。毎日の記録がそのまま月の集計になり、給与明細まで作成できる仕組みです。
-        </p>
-        <dl class="spec-grid">
-          <div class="spec-row"><dt>記録</dt><dd>施設・業務内容を複数選んで、まとめて登録できる</dd></div>
-          <div class="spec-row"><dt>入力</dt><dd>カレンダーから、過去の日付も直感的に選べる</dd></div>
-          <div class="spec-row"><dt>出力</dt><dd>正式な書式の給与明細を、A4に2名分ずつ印刷</dd></div>
-          <div class="spec-row"><dt>並び順</dt><dd>フリガナ登録で、スタッフ名を自動的にあいうえお順に</dd></div>
-          <div class="spec-row"><dt>起動</dt><dd>スマホのホーム画面にアイコンを置いて、アプリのように起動</dd></div>
-          <div class="spec-row"><dt>見守り</dt><dd>週2回、自動でシステムの状態を確認し、異常があれば通知</dd></div>
-        </dl>
-
-        <div class="ui-mockups">
-          <div>
-            <span class="mock-label">① 日付を選ぶ</span>
-            <div class="shot-frame"><img src="images/case01-date.png" alt="日付選択画面" loading="lazy"></div>
-          </div>
-          <div>
-            <span class="mock-label">② 施設と金額の設定</span>
-            <div class="shot-frame"><img src="images/case01-facility.png" alt="施設と金額の設定画面" loading="lazy"></div>
-          </div>
-          <div>
-            <span class="mock-label">③ スタッフ管理</span>
-            <div class="shot-frame"><img src="images/case01-staff.png" alt="スタッフ管理画面" loading="lazy"></div>
-          </div>
-          <div>
-            <span class="mock-label">④ 給与明細(サンプル)</span>
-            <div class="mock-payslip">
-              <div class="mock-stamp">印</div>
-              <h4>給与明細</h4>
-              <div class="mock-row"><span>氏名</span><span class="mock-blur">○○○○</span></div>
-              <div class="mock-row"><span>対象月</span><span>2026年8月分</span></div>
-              <div class="mock-row"><span>勤務件数</span><span>18件</span></div>
-              <div class="mock-row total"><span>合計支給額</span><span class="mock-blur">¥000,000</span></div>
-            </div>
-          </div>
-        </div>
-        <p class="mock-caption">※上の3枚は実際の画面です(氏名・施設名は加工済み)。給与明細のみ、金額をぼかしたサンプルです。</p>
-
-        <p class="case-quote">
-          「完成度が素晴らしく、当初のイメージ通りのものができました。」
-          <span>— ご利用者様より</span>
-        </p>
-
-        <div class="demo-cta">
-          <a class="btn btn-solid" href="https://kintai.himorogi.co.jp/" target="_blank" rel="noopener">このアプリの料金・体験版を見る
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
-          </a>
-          <p>この事例をもとにした「勤怠・給与管理アプリ」の専用ページです。スマホで触れる体験版もあります。</p>
-        </div>
+        <h2>仕立てた事例</h2>
+        <p>どれも、誰かの「不便」の一言から始まりました。<br>どんな一言から始まり、どんな形になったのかをご紹介します（クライアント様のお名前は伏せています）。</p>
       </div>
 
+      <div class="case-group-head is-first">
+        <span class="req-label">FROM OUR CLIENTS</span>
+        <h3>お客さまの不便から、仕立てたもの</h3>
+        <p>伺って、話を聞いて、出てきた不満を形にしました。</p>
+      </div>
       <div class="case-panel">
-        <span class="case-tag">CASE 02 ・ 水道工事</span>
+        <span class="case-tag">CASE 01 ・ 水道工事</span>
         <h3>とある水道工事店様の「見積・請求アプリ」</h3>
         <div class="case-request">
-          <span class="req-label">ご依頼の内容</span>
+          <span class="req-label">はじまり</span>
+          <p class="req-want" style="margin-top:0;margin-bottom:12px;"><b>20数年</b>使ってきたExcelが、使いにくくなった。</p>
           <ul>
-            <li>事務所のパソコンは、インターネットにつながっていない</li>
-            <li>Excel のような表計算ソフトも入っていない</li>
-            <li>見積書のためだけに、パソコンを入れ替えたりネット回線を引いたりするのは大げさ</li>
+            <li>この会社の見積書・請求書は、20数年前に私たちが作ったExcelのテンプレートから始まった</li>
+            <li>それ以来、必要に応じて少しずつ手を加えながら使い続けてきた</li>
+            <li>ところが事務所のパソコンはインターネットにつながっていない。ネット接続を前提にした今のOfficeでは、開くたびに不便が出るようになった</li>
           </ul>
-          <p class="req-want">それでも、お客様に出す見積書と請求書は、<b>きちんとした書式で</b>作りたい。</p>
         </div>
-        <p class="case-answer">そこで、こう仕立てました ↓</p>
+        <p class="case-answer">そこで、こう仕立て直しました ↓</p>
         <p class="case-lede">
-          今の事務所のパソコンに、ファイルを1つ置くだけで動く専用アプリ。データはそのパソコンの中だけに残り、見積書から同じ内容のまま請求書が作れます。
+          長年の使い方はそのままに、ネットもExcelも要らないアプリへ。今の事務所のパソコンにファイルを1つ置くだけで動き、データはそのパソコンの中だけに残ります。見積書から同じ内容のまま請求書が作れます。
         </p>
         <dl class="spec-grid">
           <div class="spec-row"><dt>動作</dt><dd>インターネット不要。ファイルを1つ置くだけで起動</dd></div>
@@ -700,6 +672,119 @@
         -->
       </div>
 
+      <div class="case-panel">
+        <span class="case-tag">CASE 02 ・ 福祉施設</span>
+        <h3>とある福祉施設様の「勤怠・給与管理アプリ」</h3>
+        <div class="case-request">
+          <span class="req-label">はじまり</span>
+          <p class="req-want" style="margin-top:0;margin-bottom:12px;">毎月末、<b>手書きで</b>集計していた。</p>
+          <ul>
+            <li>複数の施設をまたいで働くスタッフ。日によって入る施設が違う</li>
+            <li>同じ人でも、施設や業務によって単価が変わる</li>
+            <li>それを毎月末、記録を手で数え直し、手書きでひとりずつ計算していた</li>
+          </ul>
+        </div>
+        <p class="case-answer">そこで、こう仕立てました ↓</p>
+        <p class="case-lede">
+          カレンダーで日付を選び、施設と業務を選ぶだけで勤怠を記録。毎日の記録がそのまま月の集計になり、給与明細まで作成できる仕組みです。
+        </p>
+        <dl class="spec-grid">
+          <div class="spec-row"><dt>記録</dt><dd>施設・業務内容を複数選んで、まとめて登録できる</dd></div>
+          <div class="spec-row"><dt>入力</dt><dd>カレンダーから、過去の日付も直感的に選べる</dd></div>
+          <div class="spec-row"><dt>出力</dt><dd>正式な書式の給与明細を、A4に2名分ずつ印刷</dd></div>
+          <div class="spec-row"><dt>並び順</dt><dd>フリガナ登録で、スタッフ名を自動的にあいうえお順に</dd></div>
+          <div class="spec-row"><dt>起動</dt><dd>スマホのホーム画面にアイコンを置いて、アプリのように起動</dd></div>
+          <div class="spec-row"><dt>見守り</dt><dd>週2回、自動でシステムの状態を確認し、異常があれば通知</dd></div>
+        </dl>
+
+        <div class="ui-mockups">
+          <div>
+            <span class="mock-label">① 日付を選ぶ</span>
+            <div class="shot-frame"><img src="images/case01-date.png" alt="日付選択画面" loading="lazy"></div>
+          </div>
+          <div>
+            <span class="mock-label">② 施設と金額の設定</span>
+            <div class="shot-frame"><img src="images/case01-facility.png" alt="施設と金額の設定画面" loading="lazy"></div>
+          </div>
+          <div>
+            <span class="mock-label">③ スタッフ管理</span>
+            <div class="shot-frame"><img src="images/case01-staff.png" alt="スタッフ管理画面" loading="lazy"></div>
+          </div>
+          <div>
+            <span class="mock-label">④ 給与明細(サンプル)</span>
+            <div class="mock-payslip">
+              <div class="mock-stamp">印</div>
+              <h4>給与明細</h4>
+              <div class="mock-row"><span>氏名</span><span class="mock-blur">○○○○</span></div>
+              <div class="mock-row"><span>対象月</span><span>2026年8月分</span></div>
+              <div class="mock-row"><span>勤務件数</span><span>18件</span></div>
+              <div class="mock-row total"><span>合計支給額</span><span class="mock-blur">¥000,000</span></div>
+            </div>
+          </div>
+        </div>
+        <p class="mock-caption">※上の3枚は実際の画面です(氏名・施設名は加工済み)。給与明細のみ、金額をぼかしたサンプルです。</p>
+
+        <p class="case-quote">
+          「完成度が素晴らしく、当初のイメージ通りのものができました。」
+          <span>— ご利用者様より</span>
+        </p>
+
+        <div class="demo-cta">
+          <a class="btn btn-solid" href="https://kintai.himorogi.co.jp/" target="_blank" rel="noopener">このアプリの料金・体験版を見る
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+          <p>この事例をもとにした「勤怠・給与管理アプリ」の専用ページです。スマホで触れる体験版もあります。</p>
+        </div>
+      </div>
+
+      <div class="case-panel">
+        <span class="case-tag">CASE 03 ・ グランピング施設</span>
+        <h3>グランピング施設の「予約・シフト・給与」をひとつに ── Tasuki</h3>
+        <div class="case-request">
+          <span class="req-label">はじまり</span>
+          <p class="req-want" style="margin-top:0;margin-bottom:12px;">予約も、シフトも、給与も、<b>全部が紙と手入力</b>だった。</p>
+          <ul>
+            <li>知り合いが、いくつものグランピング施設を管理していた</li>
+            <li>予約メールは印刷して紙で管理し、それを見ながらアルバイト用の無料共有カレンダーに手で打ち込む</li>
+            <li>給与の計算も紙。同じ情報を何度も書き写すので、どうしてもミスが出る</li>
+          </ul>
+        </div>
+        <p class="case-answer">そこで、こう仕立てました ↓</p>
+        <p class="case-lede">
+          予約からシフト、給与までを、ひとつでまとめて管理できる「Tasuki」を開発しました。事務に追われる時間を減らし、その分を営業に回せるようにするためのお手伝いです。
+        </p>
+      </div>
+
+      <div class="case-group-head">
+        <span class="req-label">FROM OUR OWN WORK</span>
+        <h3>自分たちの不便から、仕立てたもの</h3>
+        <p>自分が困ったことを、自分で解決してきました。だから、御社の困りごとも分かります。</p>
+      </div>
+      <div class="grid-3">
+        <div class="problem-card origin-card">
+          <span class="req-label">パシャっと！経理くん</span>
+          <p class="origin-start">一人会社では、もう回らなくなった。</p>
+          <p>自社の記帳に加えて記帳代行も引き受け、担当が自社を含めて3社に。一人で回すやり方に限界を感じ、市販ソフトの良いところを参考に改善を重ねて生まれました。レシートを撮るだけで弥生会計への記帳まで進みます。型紙工房の第一号です。</p>
+          <a href="https://keiri.himorogi.co.jp/" target="_blank" rel="noopener">サービスを見る →</a>
+        </div>
+        <div class="problem-card origin-card">
+          <span class="req-label">そだてるノート</span>
+          <p class="origin-start">外来のたびに、手帳を書いて、見せていた。</p>
+          <p>通院のたびに手帳に記録し、診察室で見せる手間。まずAppSheetで記録アプリを作り、数年使ってきました。今はネットがある時代。見せなくても、患者と病院が普段からつながっていればいい——そう考えて作り始めたのが、患者と医師をつなぐ「そだてるノート」です。</p>
+          <a href="https://sodateru.himorogi.co.jp/" target="_blank" rel="noopener">サービスを見る →</a>
+        </div>
+        <div class="problem-card origin-card">
+          <span class="req-label">座割</span>
+          <p class="origin-start">どのシステムにも、何かが足りなかった。</p>
+          <p>イベントの座席販売を手伝っていたころ、いろいろなシステムを使っても「ここが足りない」「こうなればいいのに」が残りました。その不便を一つずつ形にして、座席予約からQR受付、カード決済までをひとつにまとめました。</p>
+          <a href="https://zawari.himorogi.co.jp/" target="_blank" rel="noopener">サービスを見る →</a>
+        </div>
+      </div>
+
+      <div class="case-group-head">
+        <span class="req-label">SAMPLE</span>
+        <h3>触って確かめられる見本</h3>
+      </div>
       <div class="case-panel sample-panel">
         <span class="case-tag">SAMPLE ・ 美容室</span>
         <h3>美容室の「カルテ＋レジ」（体験できる見本）</h3>
@@ -811,8 +896,8 @@
     <div class="wrap">
       <div class="section-head">
         <span class="section-label">Contact</span>
-        <h2>お問い合わせ</h2>
-        <p>下記のフォームからご連絡ください。内容を確認のうえ、折り返しご連絡いたします。</p>
+        <h2>まとまっていなくて、大丈夫です。</h2>
+        <p>「何となく不便」「これ、どうにかならない？」の一言からで構いません。訪問・オンライン、どちらでも伺います。内容を確認のうえ、折り返しご連絡いたします。</p>
       </div>
 
       <form class="contact-form" action="https://formspree.io/f/mdeolago" method="POST" id="contact-form">
@@ -838,12 +923,12 @@
             <input type="text" name="company_size" placeholder="例:15名">
           </label>
           <label class="field field-wide">
-            <span>今お困りのこと・現在お使いのソフトや運用方法<em>必須</em></span>
-            <textarea name="message" rows="4" required></textarea>
+            <span>今お困りのこと（一行でOK）<em>必須</em></span>
+            <textarea name="message" rows="4" required placeholder="例：毎月の集計に時間がかかる／今のソフトのここが合わない　など"></textarea>
           </label>
           <label class="field field-wide">
             <span>ご希望の時期</span>
-            <input type="text" name="timeline" placeholder="例:今年中に、まずは相談だけ など">
+            <input type="text" name="timeline" placeholder="例:まずは話を聞いてほしい、今年中に など">
           </label>
         </div>
 
